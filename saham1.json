@@ -13095,7 +13095,7 @@
         "VICO": 137,
         "BTPS": 1040,
         "TUGU": 1230,
-        "BBSI": 3010,
+        "BBSI": 3000,
         "AGRO": 113,
         "BBMD": 1975,
         "COMPOSITE": 5247.88
@@ -13147,7 +13147,7 @@
         "VICO": 139,
         "BTPS": 1045,
         "TUGU": 1215,
-        "BBSI": 3010,
+        "BBSI": 3000,
         "AGRO": 112,
         "BBMD": 1975,
         "COMPOSITE": 5194.14
@@ -13199,7 +13199,7 @@
         "VICO": 139,
         "BTPS": 1055,
         "TUGU": 1210,
-        "BBSI": 3010,
+        "BBSI": 3000,
         "AGRO": 111,
         "BBMD": 1975,
         "COMPOSITE": 5146.33
@@ -13251,7 +13251,7 @@
         "VICO": 137,
         "BTPS": 1065,
         "TUGU": 1230,
-        "BBSI": 3010,
+        "BBSI": 3000,
         "AGRO": 112,
         "BBMD": 1975,
         "COMPOSITE": 5215.85
@@ -13303,7 +13303,7 @@
         "VICO": 140,
         "BTPS": 1095,
         "TUGU": 1245,
-        "BBSI": 3010,
+        "BBSI": 3000,
         "AGRO": 112,
         "BBMD": 1975,
         "COMPOSITE": 5241.59
@@ -13355,7 +13355,7 @@
         "VICO": 139,
         "BTPS": 1135,
         "TUGU": 1165,
-        "BBSI": 3010,
+        "BBSI": 3000,
         "AGRO": 111,
         "BBMD": 1975,
         "COMPOSITE": 5197.61
@@ -13407,7 +13407,7 @@
         "VICO": 138,
         "BTPS": 1105,
         "TUGU": 1200,
-        "BBSI": 3010,
+        "BBSI": 3000,
         "AGRO": 112,
         "BBMD": 1975,
         "COMPOSITE": 5242.17
@@ -13459,7 +13459,7 @@
         "VICO": 136,
         "BTPS": 1135,
         "TUGU": 1205,
-        "BBSI": 3010,
+        "BBSI": 3000,
         "AGRO": 113,
         "BBMD": 1975,
         "COMPOSITE": 5338.46
@@ -13511,7 +13511,7 @@
         "VICO": 138,
         "BTPS": 1100,
         "TUGU": 1200,
-        "BBSI": 3010,
+        "BBSI": 3000,
         "AGRO": 113,
         "BBMD": 1975,
         "COMPOSITE": 5394.3
@@ -13563,7 +13563,7 @@
         "VICO": 135,
         "BTPS": 1110,
         "TUGU": 1195,
-        "BBSI": 3010,
+        "BBSI": 3000,
         "AGRO": 114,
         "BBMD": 1975,
         "COMPOSITE": 5476.18
@@ -13615,7 +13615,7 @@
         "VICO": 134,
         "BTPS": 1135,
         "TUGU": 1215,
-        "BBSI": 3010,
+        "BBSI": 3000,
         "AGRO": 113,
         "BBMD": 1975,
         "COMPOSITE": 5434.58
@@ -13667,7 +13667,7 @@
         "VICO": 133,
         "BTPS": 1135,
         "TUGU": 1200,
-        "BBSI": 3010,
+        "BBSI": 3000,
         "AGRO": 112,
         "BBMD": 1975,
         "COMPOSITE": 5413.14
@@ -13719,7 +13719,7 @@
         "VICO": 131,
         "BTPS": 1130,
         "TUGU": 1205,
-        "BBSI": 3010,
+        "BBSI": 3000,
         "AGRO": 111,
         "BBMD": 1975,
         "COMPOSITE": 5410.69
@@ -13771,10 +13771,62 @@
         "VICO": 129,
         "BTPS": 1115,
         "TUGU": 1195,
-        "BBSI": 3010,
+        "BBSI": 3000,
         "AGRO": 111,
         "BBMD": 1975,
-        "COMPOSITE": 5410.69
+        "COMPOSITE": 5358
+      }
+    },
+    {
+      "dateStr": "2026-12-08",
+      "prices": {
+        "BBCA": 6050,
+        "BMRI": 3960,
+        "BBRI": 3020,
+        "BBNI": 3580,
+        "ASII": 5675,
+        "BRIS": 1125,
+        "BBTN": 985,
+        "ARTO": 540,
+        "BACA": 88,
+        "BBHI": 575,
+        "GOTO": 26,
+        "BBYB": 163,
+        "BCAP": 19,
+        "BDMN": 4800,
+        "BFIN": 760,
+        "BGTG": 78,
+        "BINA": 3790,
+        "BJBR": 735,
+        "BJTM": 505,
+        "BNGA": 1655,
+        "BNII": 166,
+        "BNLI": 1505,
+        "BSIM": 715,
+        "BTPN": 2340,
+        "BVIC": 72,
+        "CFIN": 370,
+        "DNET": 9750,
+        "INPC": 123,
+        "MAYA": 161,
+        "MCOR": 55,
+        "MEGA": 1950,
+        "MREI": 920,
+        "NISP": 1185,
+        "PANS": 1555,
+        "PNBN": 785,
+        "PNIN": 595,
+        "PNLF": 165,
+        "TLKM": 2110,
+        "SRTG": 1710,
+        "TRIM": 590,
+        "VICO": 128,
+        "BTPS": 1115,
+        "TUGU": 1200,
+        "BBSI": 3000,
+        "AGRO": 111,
+        "BBMD": 1975,
+        "COMPOSITE": 5358
       }
     }
   ]
