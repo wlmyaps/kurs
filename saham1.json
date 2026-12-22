@@ -50,162 +50,6 @@
   ],
   "history": [
     {
-      "dateStr": "2025-11-12",
-      "prices": {
-        "BBCA": 8500,
-        "BMRI": 4760,
-        "BBRI": 3900,
-        "BBNI": 4460,
-        "ASII": 6450,
-        "BRIS": 2480,
-        "BBTN": 1210,
-        "ARTO": 2010,
-        "BACA": 141,
-        "BBHI": 1475,
-        "GOTO": 65,
-        "BBYB": 380,
-        "BCAP": 55,
-        "BDMN": 2530,
-        "BFIN": 765,
-        "BGTG": 114,
-        "BINA": 4490,
-        "BJBR": 805,
-        "BJTM": 540,
-        "BNGA": 1745,
-        "BNII": 208,
-        "BNLI": 5250,
-        "BSIM": 880,
-        "BTPN": 2130,
-        "BVIC": 102,
-        "CFIN": 320,
-        "DNET": 8975,
-        "INPC": 154,
-        "MAYA": 242,
-        "MCOR": 73,
-        "MEGA": 1650,
-        "MREI": 980,
-        "NISP": 1375,
-        "PANS": 1445,
-        "PNBN": 1020,
-        "PNIN": 790,
-        "PNLF": 238,
-        "TLKM": 3560,
-        "SRTG": 1670,
-        "TRIM": 630,
-        "VICO": 182,
-        "BTPS": 1370,
-        "TUGU": 1025,
-        "BBSI": 3990,
-        "AGRO": 228,
-        "BBMD": 2070,
-        "COMPOSITE": 8388.57
-      }
-    },
-    {
-      "dateStr": "2025-11-13",
-      "prices": {
-        "BBCA": 8375,
-        "BMRI": 4700,
-        "BBRI": 3870,
-        "BBNI": 4420,
-        "ASII": 6375,
-        "BRIS": 2460,
-        "BBTN": 1200,
-        "ARTO": 2030,
-        "BACA": 139,
-        "BBHI": 1485,
-        "GOTO": 64,
-        "BBYB": 378,
-        "BCAP": 57,
-        "BDMN": 2550,
-        "BFIN": 760,
-        "BGTG": 118,
-        "BINA": 4490,
-        "BJBR": 805,
-        "BJTM": 545,
-        "BNGA": 1745,
-        "BNII": 208,
-        "BNLI": 5125,
-        "BSIM": 865,
-        "BTPN": 2150,
-        "BVIC": 105,
-        "CFIN": 324,
-        "DNET": 8950,
-        "INPC": 152,
-        "MAYA": 260,
-        "MCOR": 73,
-        "MEGA": 1645,
-        "MREI": 985,
-        "NISP": 1375,
-        "PANS": 1445,
-        "PNBN": 1070,
-        "PNIN": 815,
-        "PNLF": 256,
-        "TLKM": 3500,
-        "SRTG": 1640,
-        "TRIM": 665,
-        "VICO": 184,
-        "BTPS": 1375,
-        "TUGU": 1025,
-        "BBSI": 4000,
-        "AGRO": 230,
-        "BBMD": 2050,
-        "COMPOSITE": 8372
-      }
-    },
-    {
-      "dateStr": "2025-11-14",
-      "prices": {
-        "BBCA": 8425,
-        "BMRI": 4750,
-        "BBRI": 3900,
-        "BBNI": 4390,
-        "ASII": 6400,
-        "BRIS": 2490,
-        "BBTN": 1195,
-        "ARTO": 2020,
-        "BACA": 146,
-        "BBHI": 1470,
-        "GOTO": 65,
-        "BBYB": 372,
-        "BCAP": 56,
-        "BDMN": 2540,
-        "BFIN": 755,
-        "BGTG": 116,
-        "BINA": 4490,
-        "BJBR": 800,
-        "BJTM": 545,
-        "BNGA": 1735,
-        "BNII": 204,
-        "BNLI": 5150,
-        "BSIM": 865,
-        "BTPN": 2130,
-        "BVIC": 108,
-        "CFIN": 328,
-        "DNET": 8925,
-        "INPC": 152,
-        "MAYA": 254,
-        "MCOR": 72,
-        "MEGA": 1645,
-        "MREI": 985,
-        "NISP": 1375,
-        "PANS": 1450,
-        "PNBN": 1040,
-        "PNIN": 820,
-        "PNLF": 256,
-        "TLKM": 3550,
-        "SRTG": 1605,
-        "TRIM": 630,
-        "VICO": 184,
-        "BTPS": 1380,
-        "TUGU": 1020,
-        "BBSI": 4000,
-        "AGRO": 228,
-        "BBMD": 2050,
-        "COMPOSITE": 8370.44
-      }
-    },
-    {
       "dateStr": "2025-11-17",
       "prices": {
         "BBCA": 8575,
@@ -10757,7 +10601,7 @@
         "TUGU": 1560,
         "BBSI": 3970,
         "AGRO": 140,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 6241.89
       }
     },
@@ -10809,7 +10653,7 @@
         "TUGU": 1570,
         "BBSI": 3450,
         "AGRO": 134,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 6147.86
       }
     },
@@ -10861,7 +10705,7 @@
         "TUGU": 1510,
         "BBSI": 3230,
         "AGRO": 134,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 6121.7
       }
     },
@@ -10913,7 +10757,7 @@
         "TUGU": 1475,
         "BBSI": 3650,
         "AGRO": 134,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 6071.14
       }
     },
@@ -10965,7 +10809,7 @@
         "TUGU": 1375,
         "BBSI": 3580,
         "AGRO": 134,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 6009.5
       }
     },
@@ -11017,7 +10861,7 @@
         "TUGU": 1410,
         "BBSI": 3570,
         "AGRO": 135,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 6036.89
       }
     },
@@ -11069,7 +10913,7 @@
         "TUGU": 1545,
         "BBSI": 3490,
         "AGRO": 136,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 6118.86
       }
     },
@@ -11121,7 +10965,7 @@
         "TUGU": 1515,
         "BBSI": 3310,
         "AGRO": 140,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 6192.93
       }
     },
@@ -11173,7 +11017,7 @@
         "TUGU": 1525,
         "BBSI": 3080,
         "AGRO": 140,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 6146.72
       }
     },
@@ -11225,7 +11069,7 @@
         "TUGU": 1460,
         "BBSI": 3000,
         "AGRO": 135,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 6031.28
       }
     },
@@ -11277,7 +11121,7 @@
         "TUGU": 1510,
         "BBSI": 2990,
         "AGRO": 134,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 6093.76
       }
     },
@@ -11329,7 +11173,7 @@
         "TUGU": 1495,
         "BBSI": 2910,
         "AGRO": 132,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5936.15
       }
     },
@@ -11381,7 +11225,7 @@
         "TUGU": 1485,
         "BBSI": 2900,
         "AGRO": 131,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5925.98
       }
     },
@@ -11433,7 +11277,7 @@
         "TUGU": 1465,
         "BBSI": 2830,
         "AGRO": 131,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5943.02
       }
     },
@@ -11485,7 +11329,7 @@
         "TUGU": 1450,
         "BBSI": 2910,
         "AGRO": 128,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5863.78
       }
     },
@@ -11537,7 +11381,7 @@
         "TUGU": 1250,
         "BBSI": 2860,
         "AGRO": 109,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5185.1
       }
     },
@@ -11589,7 +11433,7 @@
         "TUGU": 1290,
         "BBSI": 2990,
         "AGRO": 104,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 4996.61
       }
     },
@@ -11641,7 +11485,7 @@
         "TUGU": 1355,
         "BBSI": 3000,
         "AGRO": 114,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5278.89
       }
     },
@@ -11693,7 +11537,7 @@
         "TUGU": 1375,
         "BBSI": 2980,
         "AGRO": 112,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5328.36
       }
     },
@@ -11745,7 +11589,7 @@
         "TUGU": 1385,
         "BBSI": 2960,
         "AGRO": 117,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5387.91
       }
     },
@@ -11797,7 +11641,7 @@
         "TUGU": 1380,
         "BBSI": 2880,
         "AGRO": 118,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5439.26
       }
     },
@@ -11849,7 +11693,7 @@
         "TUGU": 1360,
         "BBSI": 3010,
         "AGRO": 116,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5373.09
       }
     },
@@ -11901,7 +11745,7 @@
         "TUGU": 1380,
         "BBSI": 2930,
         "AGRO": 113,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5266.13
       }
     },
@@ -11953,7 +11797,7 @@
         "TUGU": 1410,
         "BBSI": 2960,
         "AGRO": 115,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5282.31
       }
     },
@@ -12005,7 +11849,7 @@
         "TUGU": 1335,
         "BBSI": 2990,
         "AGRO": 111,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5098.06
       }
     },
@@ -12057,7 +11901,7 @@
         "TUGU": 1245,
         "BBSI": 2990,
         "AGRO": 108,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5057.05
       }
     },
@@ -12109,7 +11953,7 @@
         "TUGU": 1250,
         "BBSI": 2900,
         "AGRO": 108,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5096.83
       }
     },
@@ -12161,7 +12005,7 @@
         "TUGU": 1225,
         "BBSI": 2920,
         "AGRO": 103,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 4904.29
       }
     },
@@ -12213,7 +12057,7 @@
         "TUGU": 1230,
         "BBSI": 3080,
         "AGRO": 103,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 4919.77
       }
     },
@@ -12265,7 +12109,7 @@
         "TUGU": 1215,
         "BBSI": 2980,
         "AGRO": 104,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5030.26
       }
     },
@@ -12317,7 +12161,7 @@
         "TUGU": 1240,
         "BBSI": 3000,
         "AGRO": 104,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5050.43
       }
     },
@@ -12369,7 +12213,7 @@
         "TUGU": 1230,
         "BBSI": 3020,
         "AGRO": 105,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5073.77
       }
     },
@@ -12421,7 +12265,7 @@
         "TUGU": 1215,
         "BBSI": 2910,
         "AGRO": 106,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5125.73
       }
     },
@@ -12473,7 +12317,7 @@
         "TUGU": 1205,
         "BBSI": 3000,
         "AGRO": 107,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5115.04
       }
     },
@@ -12525,7 +12369,7 @@
         "TUGU": 1210,
         "BBSI": 3010,
         "AGRO": 109,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5250.9
       }
     },
@@ -12577,7 +12421,7 @@
         "TUGU": 1200,
         "BBSI": 3040,
         "AGRO": 111,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5344.41
       }
     },
@@ -12629,7 +12473,7 @@
         "TUGU": 1210,
         "BBSI": 3020,
         "AGRO": 110,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5320.98
       }
     },
@@ -12681,7 +12525,7 @@
         "TUGU": 1240,
         "BBSI": 3010,
         "AGRO": 116,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5304.76
       }
     },
@@ -12733,7 +12577,7 @@
         "TUGU": 1230,
         "BBSI": 3000,
         "AGRO": 113,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5247.88
       }
     },
@@ -12785,7 +12629,7 @@
         "TUGU": 1215,
         "BBSI": 3000,
         "AGRO": 112,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5194.14
       }
     },
@@ -12837,7 +12681,7 @@
         "TUGU": 1210,
         "BBSI": 3000,
         "AGRO": 111,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5146.33
       }
     },
@@ -12889,7 +12733,7 @@
         "TUGU": 1230,
         "BBSI": 3000,
         "AGRO": 112,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5215.85
       }
     },
@@ -12941,7 +12785,7 @@
         "TUGU": 1245,
         "BBSI": 3000,
         "AGRO": 112,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5241.59
       }
     },
@@ -12993,7 +12837,7 @@
         "TUGU": 1165,
         "BBSI": 2990,
         "AGRO": 111,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5197.61
       }
     },
@@ -13045,7 +12889,7 @@
         "TUGU": 1200,
         "BBSI": 2990,
         "AGRO": 112,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5242.17
       }
     },
@@ -13097,7 +12941,7 @@
         "TUGU": 1205,
         "BBSI": 2990,
         "AGRO": 113,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5338.46
       }
     },
@@ -13147,9 +12991,9 @@
         "VICO": 138,
         "BTPS": 1100,
         "TUGU": 1200,
-        "BBSI": 2990,
+        "BBSI": 2840,
         "AGRO": 113,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5394.3
       }
     },
@@ -13199,9 +13043,9 @@
         "VICO": 135,
         "BTPS": 1110,
         "TUGU": 1195,
-        "BBSI": 2990,
+        "BBSI": 2840,
         "AGRO": 114,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5476.18
       }
     },
@@ -13251,9 +13095,9 @@
         "VICO": 134,
         "BTPS": 1135,
         "TUGU": 1215,
-        "BBSI": 2990,
+        "BBSI": 2840,
         "AGRO": 113,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5434.58
       }
     },
@@ -13303,9 +13147,9 @@
         "VICO": 133,
         "BTPS": 1135,
         "TUGU": 1200,
-        "BBSI": 2990,
+        "BBSI": 2840,
         "AGRO": 112,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5413.14
       }
     },
@@ -13355,9 +13199,9 @@
         "VICO": 131,
         "BTPS": 1130,
         "TUGU": 1205,
-        "BBSI": 2990,
+        "BBSI": 2840,
         "AGRO": 111,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5410.69
       }
     },
@@ -13407,9 +13251,9 @@
         "VICO": 129,
         "BTPS": 1115,
         "TUGU": 1195,
-        "BBSI": 2990,
+        "BBSI": 2840,
         "AGRO": 111,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5358
       }
     },
@@ -13459,9 +13303,9 @@
         "VICO": 128,
         "BTPS": 1115,
         "TUGU": 1200,
-        "BBSI": 2990,
+        "BBSI": 2840,
         "AGRO": 111,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5352.62
       }
     },
@@ -13511,9 +13355,9 @@
         "VICO": 161,
         "BTPS": 1105,
         "TUGU": 1205,
-        "BBSI": 2990,
+        "BBSI": 2840,
         "AGRO": 109,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5262.6
       }
     },
@@ -13563,9 +13407,9 @@
         "VICO": 150,
         "BTPS": 1115,
         "TUGU": 1200,
-        "BBSI": 2990,
+        "BBSI": 2840,
         "AGRO": 110,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5312.36
       }
     },
@@ -13615,9 +13459,9 @@
         "VICO": 140,
         "BTPS": 1090,
         "TUGU": 1190,
-        "BBSI": 2990,
+        "BBSI": 2840,
         "AGRO": 108,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5194.49
       }
     },
@@ -13667,9 +13511,9 @@
         "VICO": 132,
         "BTPS": 1095,
         "TUGU": 1200,
-        "BBSI": 2990,
+        "BBSI": 2840,
         "AGRO": 107,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5170.5
       }
     },
@@ -13719,9 +13563,9 @@
         "VICO": 123,
         "BTPS": 1095,
         "TUGU": 1185,
-        "BBSI": 2990,
+        "BBSI": 2840,
         "AGRO": 105,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5120.5
       }
     },
@@ -13771,9 +13615,9 @@
         "VICO": 120,
         "BTPS": 1080,
         "TUGU": 1185,
-        "BBSI": 2990,
+        "BBSI": 2840,
         "AGRO": 104,
-        "BBMD": 1950,
+        "BBMD": 1990,
         "COMPOSITE": 5076.01
       }
     },
@@ -13823,10 +13667,166 @@
         "VICO": 118,
         "BTPS": 1065,
         "TUGU": 1200,
-        "BBSI": 2990,
+        "BBSI": 2840,
         "AGRO": 103,
-        "BBMD": 1950,
-        "COMPOSITE": 5076.01
+        "BBMD": 1990,
+        "COMPOSITE": 5061.28
+      }
+    },
+    {
+      "dateStr": "2026-12-18",
+      "prices": {
+        "BBCA": 5975,
+        "BMRI": 3890,
+        "BBRI": 3040,
+        "BBNI": 3320,
+        "ASII": 5600,
+        "BRIS": 1075,
+        "BBTN": 905,
+        "ARTO": 500,
+        "BACA": 82,
+        "BBHI": 525,
+        "GOTO": 24,
+        "BBYB": 149,
+        "BCAP": 19,
+        "BDMN": 4750,
+        "BFIN": 720,
+        "BGTG": 71,
+        "BINA": 4110,
+        "BJBR": 715,
+        "BJTM": 500,
+        "BNGA": 1420,
+        "BNII": 164,
+        "BNLI": 1450,
+        "BSIM": 680,
+        "BTPN": 2340,
+        "BVIC": 69,
+        "CFIN": 324,
+        "DNET": 9875,
+        "INPC": 105,
+        "MAYA": 159,
+        "MCOR": 55,
+        "MEGA": 1990,
+        "MREI": 920,
+        "NISP": 1155,
+        "PANS": 1550,
+        "PNBN": 700,
+        "PNIN": 570,
+        "PNLF": 151,
+        "TLKM": 2200,
+        "SRTG": 1770,
+        "TRIM": 585,
+        "VICO": 121,
+        "BTPS": 1085,
+        "TUGU": 1205,
+        "BBSI": 2840,
+        "AGRO": 105,
+        "BBMD": 1990,
+        "COMPOSITE": 5191.5
+      }
+    },
+    {
+      "dateStr": "2026-12-21",
+      "prices": {
+        "BBCA": 5975,
+        "BMRI": 3950,
+        "BBRI": 3000,
+        "BBNI": 3300,
+        "ASII": 5650,
+        "BRIS": 1100,
+        "BBTN": 920,
+        "ARTO": 515,
+        "BACA": 82,
+        "BBHI": 515,
+        "GOTO": 24,
+        "BBYB": 148,
+        "BCAP": 19,
+        "BDMN": 4680,
+        "BFIN": 720,
+        "BGTG": 72,
+        "BINA": 4100,
+        "BJBR": 720,
+        "BJTM": 498,
+        "BNGA": 1440,
+        "BNII": 163,
+        "BNLI": 1465,
+        "BSIM": 690,
+        "BTPN": 2340,
+        "BVIC": 70,
+        "CFIN": 324,
+        "DNET": 10150,
+        "INPC": 106,
+        "MAYA": 159,
+        "MCOR": 55,
+        "MEGA": 1995,
+        "MREI": 920,
+        "NISP": 1160,
+        "PANS": 1560,
+        "PNBN": 710,
+        "PNIN": 570,
+        "PNLF": 152,
+        "TLKM": 2170,
+        "SRTG": 1785,
+        "TRIM": 580,
+        "VICO": 117,
+        "BTPS": 1070,
+        "TUGU": 1200,
+        "BBSI": 2840,
+        "AGRO": 105,
+        "BBMD": 1990,
+        "COMPOSITE": 5191.83
+      }
+    },
+    {
+      "dateStr": "2026-12-22",
+      "prices": {
+        "BBCA": 5975,
+        "BMRI": 3960,
+        "BBRI": 2970,
+        "BBNI": 3300,
+        "ASII": 5600,
+        "BRIS": 1065,
+        "BBTN": 915,
+        "ARTO": 530,
+        "BACA": 81,
+        "BBHI": 525,
+        "GOTO": 24,
+        "BBYB": 148,
+        "BCAP": 18,
+        "BDMN": 4590,
+        "BFIN": 720,
+        "BGTG": 72,
+        "BINA": 4070,
+        "BJBR": 715,
+        "BJTM": 500,
+        "BNGA": 1445,
+        "BNII": 162,
+        "BNLI": 1465,
+        "BSIM": 695,
+        "BTPN": 2340,
+        "BVIC": 69,
+        "CFIN": 326,
+        "DNET": 9950,
+        "INPC": 124,
+        "MAYA": 159,
+        "MCOR": 55,
+        "MEGA": 1990,
+        "MREI": 920,
+        "NISP": 1170,
+        "PANS": 1550,
+        "PNBN": 725,
+        "PNIN": 570,
+        "PNLF": 151,
+        "TLKM": 2160,
+        "SRTG": 1780,
+        "TRIM": 570,
+        "VICO": 117,
+        "BTPS": 1075,
+        "TUGU": 1205,
+        "BBSI": 2840,
+        "AGRO": 104,
+        "BBMD": 1990,
+        "COMPOSITE": 5191.83
       }
     }
   ]
